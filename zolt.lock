@@ -1,7 +1,7 @@
 version = 7
-projectResolutionFingerprint = "sha256:a34e106caea27b9fbbb6e83605a9f3cb80875abc5a757f216be64b165622a7cf"
-projectResolutionInputFingerprints = ["dependencies.compile.workspace=sha256:9f3dc632662d9dd2d8d02897640477a46405bcd873ca89a6b4da7b58b435faef", "dependencies.compile=sha256:3609c66ea9ae0200a47c116512e1ff4f661e0a4606d2792f31b7ceeb67404188", "dependencies.processor=sha256:619b872323dcd53f7edc3303ae33e1c7381ea3eb68d5eab5836f7995539f16ca", "dependencies.test.workspace=sha256:9fc2d1e7c8f27ced91d0c34c2192c6ead83f195b9bd01f3e73ae014d956abbb9", "dependencies.test=sha256:42c70cf209b484cc9dca6a3c28b6d13013b3221809f152934110afc64a73c0d7", "framework.quarkus=sha256:e447fbb929f622fe6ee07267964cac8f31c0b3380d4a50b4733eba2ce094aab7", "framework.springBoot.native=sha256:eca2c053afaa9daa892c9a7dcb80c431439356de3724b3841f7ee18500069c37", "java=sha256:9e5c4096782117d2b8139207fa4fdf9e80b92d5ed9179ce0bfe3bf52419ef67f", "package=sha256:8462392284aca9a993f307d98a9e0668e42e65ceb7dff32664c9be95aadc39cf", "platforms=sha256:d3167aa556b6809253fc04ff42658b908120900eda68f2da1287d87c40265059", "repositories=sha256:88b6d27a47e6ce5382b8066f0daeab659ce6023fae6c23129100a3317eec328e", "schema=sha256:7bca14c4122d16529ae895991b9707030c97969b297b70b9cf7dce415dbefb6c"]
-workspaceResolutionInputFingerprint = "sha256:3d4e34d6667cbec981835e381b9e4b22415b6dc323347c5b75b1951652c50d6a"
+projectResolutionFingerprint = "sha256:ee5c46f6f268bf68da5373554b8c3980d6610443aaf80f86d3b1dd31fa223ba2"
+projectResolutionInputFingerprints = ["dependencies.compile.workspace=sha256:9f3dc632662d9dd2d8d02897640477a46405bcd873ca89a6b4da7b58b435faef", "dependencies.compile=sha256:3609c66ea9ae0200a47c116512e1ff4f661e0a4606d2792f31b7ceeb67404188", "dependencies.processor=sha256:619b872323dcd53f7edc3303ae33e1c7381ea3eb68d5eab5836f7995539f16ca", "dependencies.test.workspace=sha256:9fc2d1e7c8f27ced91d0c34c2192c6ead83f195b9bd01f3e73ae014d956abbb9", "dependencies.test=sha256:42c70cf209b484cc9dca6a3c28b6d13013b3221809f152934110afc64a73c0d7", "framework.quarkus=sha256:e447fbb929f622fe6ee07267964cac8f31c0b3380d4a50b4733eba2ce094aab7", "framework.springBoot.native=sha256:eca2c053afaa9daa892c9a7dcb80c431439356de3724b3841f7ee18500069c37", "java=sha256:9e5c4096782117d2b8139207fa4fdf9e80b92d5ed9179ce0bfe3bf52419ef67f", "package=sha256:8462392284aca9a993f307d98a9e0668e42e65ceb7dff32664c9be95aadc39cf", "platforms=sha256:b898481c825e839a7e7067c1060ccb067506db5b4bf7e1a35de2619b491fd60b", "repositories=sha256:88b6d27a47e6ce5382b8066f0daeab659ce6023fae6c23129100a3317eec328e", "schema=sha256:7bca14c4122d16529ae895991b9707030c97969b297b70b9cf7dce415dbefb6c"]
+workspaceResolutionInputFingerprint = "sha256:5a1b28a7b34870838f95ecc84c51a676d257198dd55027a3a8eebc1465667dfb"
 
 [[dependencyRoot]]
 member = "apps/jarproof"
@@ -48,14 +48,14 @@ resolvedScope = "test"
 [[dependencyRoot]]
 member = "apps/jarproof"
 id = "org.junit.jupiter:junit-jupiter"
-version = "5.14.4"
+version = "5.14.5"
 lane = "test"
 resolvedScope = "test"
 
 [[dependencyRoot]]
 member = "apps/jarproof"
 id = "org.junit.platform:junit-platform-console"
-version = "1.14.4"
+version = "1.14.5"
 lane = "test"
 resolvedScope = "test"
 
@@ -125,14 +125,14 @@ resolvedScope = "compile"
 [[dependencyRoot]]
 member = "guardrails/jarproof-architecture-tests"
 id = "org.junit.jupiter:junit-jupiter"
-version = "5.14.4"
+version = "5.14.5"
 lane = "test"
 resolvedScope = "test"
 
 [[dependencyRoot]]
 member = "guardrails/jarproof-architecture-tests"
 id = "org.junit.platform:junit-platform-console"
-version = "1.14.4"
+version = "1.14.5"
 lane = "test"
 resolvedScope = "test"
 
@@ -146,14 +146,14 @@ resolvedScope = "test"
 [[dependencyRoot]]
 member = "modules/jarproof-api"
 id = "org.junit.jupiter:junit-jupiter"
-version = "5.14.4"
+version = "5.14.5"
 lane = "test"
 resolvedScope = "test"
 
 [[dependencyRoot]]
 member = "modules/jarproof-api"
 id = "org.junit.platform:junit-platform-console"
-version = "1.14.4"
+version = "1.14.5"
 lane = "test"
 resolvedScope = "test"
 
@@ -174,14 +174,14 @@ resolvedScope = "compile"
 [[dependencyRoot]]
 member = "modules/jarproof-engine"
 id = "org.junit.jupiter:junit-jupiter"
-version = "5.14.4"
+version = "5.14.5"
 lane = "test"
 resolvedScope = "test"
 
 [[dependencyRoot]]
 member = "modules/jarproof-engine"
 id = "org.junit.platform:junit-platform-console"
-version = "1.14.4"
+version = "1.14.5"
 lane = "test"
 resolvedScope = "test"
 
@@ -447,122 +447,122 @@ dependencies = []
 
 [[package]]
 id = "org.junit.jupiter:junit-jupiter-api"
-version = "5.14.4"
+version = "5.14.5"
 source = "central"
 scope = "test"
 direct = false
-jar = "blobs/v2/sha256/aa1ae085fd92dfdbf85d867e60e59adc599bac183b46fc7e0698198bf426ad3f/junit-jupiter-api-5.14.4.jar"
-pom = "blobs/v2/sha256/4c175189fd774dcd90cb23cfcab2ce9dbf2f5d0a16d7ef3702e7cfcd6411a762/junit-jupiter-api-5.14.4.pom"
-jarSha256 = "aa1ae085fd92dfdbf85d867e60e59adc599bac183b46fc7e0698198bf426ad3f"
-pomSha256 = "4c175189fd774dcd90cb23cfcab2ce9dbf2f5d0a16d7ef3702e7cfcd6411a762"
+jar = "blobs/v2/sha256/508e560d6f5e624bcc0077982f77cfb849188bfe4ffd866c6737fd97700ba9e3/junit-jupiter-api-5.14.5.jar"
+pom = "blobs/v2/sha256/10380c86ee0e9fdf7f657c54d52c414df9a023e575ba9f00c91140d5c1e2d47a/junit-jupiter-api-5.14.5.pom"
+jarSha256 = "508e560d6f5e624bcc0077982f77cfb849188bfe4ffd866c6737fd97700ba9e3"
+pomSha256 = "10380c86ee0e9fdf7f657c54d52c414df9a023e575ba9f00c91140d5c1e2d47a"
 members = ["apps/jarproof", "guardrails/jarproof-architecture-tests", "modules/jarproof-api", "modules/jarproof-engine"]
-dependencies = ["org.apiguardian:apiguardian-api:1.1.2:jar:test", "org.junit.platform:junit-platform-commons:1.14.4:jar:test", "org.opentest4j:opentest4j:1.3.0:jar:test"]
+dependencies = ["org.apiguardian:apiguardian-api:1.1.2:jar:test", "org.junit.platform:junit-platform-commons:1.14.5:jar:test", "org.opentest4j:opentest4j:1.3.0:jar:test"]
 
 [[package]]
 id = "org.junit.jupiter:junit-jupiter-engine"
-version = "5.14.4"
+version = "5.14.5"
 source = "central"
 scope = "test"
 direct = false
-jar = "blobs/v2/sha256/e1e35cf651ae1635638d431ea4412d5c65938be54150444f07ba659586042b11/junit-jupiter-engine-5.14.4.jar"
-pom = "blobs/v2/sha256/12329741c655ff5010a3d4758bb34b98e57ac8f971a6fa0fb872c6d60ab87e84/junit-jupiter-engine-5.14.4.pom"
-jarSha256 = "e1e35cf651ae1635638d431ea4412d5c65938be54150444f07ba659586042b11"
-pomSha256 = "12329741c655ff5010a3d4758bb34b98e57ac8f971a6fa0fb872c6d60ab87e84"
+jar = "blobs/v2/sha256/5af62c2d7f2667dc5c913dde20b3827941450cad8b37a4308327bc3e238e5195/junit-jupiter-engine-5.14.5.jar"
+pom = "blobs/v2/sha256/4c74f54259dc1dc4af1934c86d577423ed2082232aadbfdb2bdd08a2c5318fd8/junit-jupiter-engine-5.14.5.pom"
+jarSha256 = "5af62c2d7f2667dc5c913dde20b3827941450cad8b37a4308327bc3e238e5195"
+pomSha256 = "4c74f54259dc1dc4af1934c86d577423ed2082232aadbfdb2bdd08a2c5318fd8"
 members = ["apps/jarproof", "guardrails/jarproof-architecture-tests", "modules/jarproof-api", "modules/jarproof-engine"]
-dependencies = ["org.apiguardian:apiguardian-api:1.1.2:jar:test", "org.junit.jupiter:junit-jupiter-api:5.14.4:jar:test", "org.junit.platform:junit-platform-engine:1.14.4:jar:test"]
+dependencies = ["org.apiguardian:apiguardian-api:1.1.2:jar:test", "org.junit.jupiter:junit-jupiter-api:5.14.5:jar:test", "org.junit.platform:junit-platform-engine:1.14.5:jar:test"]
 
 [[package]]
 id = "org.junit.jupiter:junit-jupiter-params"
-version = "5.14.4"
+version = "5.14.5"
 source = "central"
 scope = "test"
 direct = false
-jar = "blobs/v2/sha256/28f2a8dab5b9d259b18fa6b0ba5a6f302cbc70dd875f42032ea9e3afea09a870/junit-jupiter-params-5.14.4.jar"
-pom = "blobs/v2/sha256/ab1a2b4bb5b74a4aeac1fd220ccf3ad60f279bb7a153b6b0b8232cd3ed81f62b/junit-jupiter-params-5.14.4.pom"
-jarSha256 = "28f2a8dab5b9d259b18fa6b0ba5a6f302cbc70dd875f42032ea9e3afea09a870"
-pomSha256 = "ab1a2b4bb5b74a4aeac1fd220ccf3ad60f279bb7a153b6b0b8232cd3ed81f62b"
+jar = "blobs/v2/sha256/ae3336641d3dcd118485ef592baf3714131658fcad9411d7028e6334c3b7e79b/junit-jupiter-params-5.14.5.jar"
+pom = "blobs/v2/sha256/a40e7c0c9708c48cced5f574f544a2952dbbf6771554c751b06021cc50333d38/junit-jupiter-params-5.14.5.pom"
+jarSha256 = "ae3336641d3dcd118485ef592baf3714131658fcad9411d7028e6334c3b7e79b"
+pomSha256 = "a40e7c0c9708c48cced5f574f544a2952dbbf6771554c751b06021cc50333d38"
 members = ["apps/jarproof", "guardrails/jarproof-architecture-tests", "modules/jarproof-api", "modules/jarproof-engine"]
-dependencies = ["org.apiguardian:apiguardian-api:1.1.2:jar:test", "org.junit.jupiter:junit-jupiter-api:5.14.4:jar:test"]
+dependencies = ["org.apiguardian:apiguardian-api:1.1.2:jar:test", "org.junit.jupiter:junit-jupiter-api:5.14.5:jar:test"]
 
 [[package]]
 id = "org.junit.jupiter:junit-jupiter"
-version = "5.14.4"
+version = "5.14.5"
 source = "central"
 scope = "test"
 direct = true
-jar = "blobs/v2/sha256/a573c9a99af73e1889d1d3ed7e12067c85cff6a821b96a1916e5ccccc375ae58/junit-jupiter-5.14.4.jar"
-pom = "blobs/v2/sha256/474487daaef15e3bf6a0a80b8388ed102ab6e6aa08432cb453d13d75968039d6/junit-jupiter-5.14.4.pom"
-jarSha256 = "a573c9a99af73e1889d1d3ed7e12067c85cff6a821b96a1916e5ccccc375ae58"
-pomSha256 = "474487daaef15e3bf6a0a80b8388ed102ab6e6aa08432cb453d13d75968039d6"
+jar = "blobs/v2/sha256/0e69c19623d10d0992b88bf33d567d284beff0f8c5cbbee26844db6b980224cb/junit-jupiter-5.14.5.jar"
+pom = "blobs/v2/sha256/6f1d7cd5b305d8d2d6e0620ff6aadbcf6a488f5d3c982e9b86cbebdef7fdfe82/junit-jupiter-5.14.5.pom"
+jarSha256 = "0e69c19623d10d0992b88bf33d567d284beff0f8c5cbbee26844db6b980224cb"
+pomSha256 = "6f1d7cd5b305d8d2d6e0620ff6aadbcf6a488f5d3c982e9b86cbebdef7fdfe82"
 members = ["apps/jarproof", "guardrails/jarproof-architecture-tests", "modules/jarproof-api", "modules/jarproof-engine"]
-policies = ["managed-version: org.junit.jupiter:junit-jupiter -> 5.14.4 from org.junit:junit-bom:5.14.4"]
-dependencies = ["org.junit.jupiter:junit-jupiter-api:5.14.4:jar:test", "org.junit.jupiter:junit-jupiter-engine:5.14.4:jar:test", "org.junit.jupiter:junit-jupiter-params:5.14.4:jar:test"]
+policies = ["managed-version: org.junit.jupiter:junit-jupiter -> 5.14.5 from org.junit:junit-bom:5.14.5"]
+dependencies = ["org.junit.jupiter:junit-jupiter-api:5.14.5:jar:test", "org.junit.jupiter:junit-jupiter-engine:5.14.5:jar:test", "org.junit.jupiter:junit-jupiter-params:5.14.5:jar:test"]
 
 [[package]]
 id = "org.junit.platform:junit-platform-commons"
-version = "1.14.4"
+version = "1.14.5"
 source = "central"
 scope = "test"
 direct = false
-jar = "blobs/v2/sha256/55c8a0c069ac1bc4e1f8bbb26b5eae95cbd10e4ff1b23248441ab61a607381e1/junit-platform-commons-1.14.4.jar"
-pom = "blobs/v2/sha256/d77be81708cf9836db7a09908e6d9e4d94c527e090bd594cc4af06711b9d853d/junit-platform-commons-1.14.4.pom"
-jarSha256 = "55c8a0c069ac1bc4e1f8bbb26b5eae95cbd10e4ff1b23248441ab61a607381e1"
-pomSha256 = "d77be81708cf9836db7a09908e6d9e4d94c527e090bd594cc4af06711b9d853d"
+jar = "blobs/v2/sha256/30944be7344eb5637789afa7d6a8f19c657c67ce49c305b64d89fb0d4026a274/junit-platform-commons-1.14.5.jar"
+pom = "blobs/v2/sha256/bea147fe202e23be448053f8b61e1f27633b9ffb309e273a2e053a6c62366caa/junit-platform-commons-1.14.5.pom"
+jarSha256 = "30944be7344eb5637789afa7d6a8f19c657c67ce49c305b64d89fb0d4026a274"
+pomSha256 = "bea147fe202e23be448053f8b61e1f27633b9ffb309e273a2e053a6c62366caa"
 members = ["apps/jarproof", "guardrails/jarproof-architecture-tests", "modules/jarproof-api", "modules/jarproof-engine"]
 dependencies = ["org.apiguardian:apiguardian-api:1.1.2:jar:test"]
 
 [[package]]
 id = "org.junit.platform:junit-platform-console"
-version = "1.14.4"
+version = "1.14.5"
 source = "central"
 scope = "test"
 direct = true
-jar = "blobs/v2/sha256/8fba295a9aaced613062b7a8486758b71418e1545a3775de8df9ed76cc062383/junit-platform-console-1.14.4.jar"
-pom = "blobs/v2/sha256/c9b4f431a7590f6b3c3969fbf45c275708645c3016263106beb69e82e8c02a2d/junit-platform-console-1.14.4.pom"
-jarSha256 = "8fba295a9aaced613062b7a8486758b71418e1545a3775de8df9ed76cc062383"
-pomSha256 = "c9b4f431a7590f6b3c3969fbf45c275708645c3016263106beb69e82e8c02a2d"
+jar = "blobs/v2/sha256/4e010073cf415fcf77e9e17efe10f426713cb2a0d0a334fe906f44d57d5be2c6/junit-platform-console-1.14.5.jar"
+pom = "blobs/v2/sha256/b433cd1ffa47769c88dcc52b370bf73f0d12d4eb047deb3764f0bccabe0ad4f5/junit-platform-console-1.14.5.pom"
+jarSha256 = "4e010073cf415fcf77e9e17efe10f426713cb2a0d0a334fe906f44d57d5be2c6"
+pomSha256 = "b433cd1ffa47769c88dcc52b370bf73f0d12d4eb047deb3764f0bccabe0ad4f5"
 members = ["apps/jarproof", "guardrails/jarproof-architecture-tests", "modules/jarproof-api", "modules/jarproof-engine"]
-policies = ["managed-version: org.junit.platform:junit-platform-console -> 1.14.4 from org.junit:junit-bom:5.14.4"]
-dependencies = ["org.apiguardian:apiguardian-api:1.1.2:jar:test", "org.junit.platform:junit-platform-reporting:1.14.4:jar:test"]
+policies = ["managed-version: org.junit.platform:junit-platform-console -> 1.14.5 from org.junit:junit-bom:5.14.5"]
+dependencies = ["org.apiguardian:apiguardian-api:1.1.2:jar:test", "org.junit.platform:junit-platform-reporting:1.14.5:jar:test"]
 
 [[package]]
 id = "org.junit.platform:junit-platform-engine"
-version = "1.14.4"
+version = "1.14.5"
 source = "central"
 scope = "test"
 direct = false
-jar = "blobs/v2/sha256/3c7f3f84a6747aef0db6bd5fdd2a6c8fe37132e653c939bd67387377af66d91c/junit-platform-engine-1.14.4.jar"
-pom = "blobs/v2/sha256/180af15472ac69c91902fbbd210566e78a82fd6d34e63d3fbada687f51614e64/junit-platform-engine-1.14.4.pom"
-jarSha256 = "3c7f3f84a6747aef0db6bd5fdd2a6c8fe37132e653c939bd67387377af66d91c"
-pomSha256 = "180af15472ac69c91902fbbd210566e78a82fd6d34e63d3fbada687f51614e64"
+jar = "blobs/v2/sha256/a5cafbf2ea2ddd52bcd5b0b532db67b939d1fc3338555b6e073c32b46d7645f5/junit-platform-engine-1.14.5.jar"
+pom = "blobs/v2/sha256/3708bf95c36d8e741f2da44d7f4963cae6221013069fee36c4a886ae72d51523/junit-platform-engine-1.14.5.pom"
+jarSha256 = "a5cafbf2ea2ddd52bcd5b0b532db67b939d1fc3338555b6e073c32b46d7645f5"
+pomSha256 = "3708bf95c36d8e741f2da44d7f4963cae6221013069fee36c4a886ae72d51523"
 members = ["apps/jarproof", "guardrails/jarproof-architecture-tests", "modules/jarproof-api", "modules/jarproof-engine"]
-dependencies = ["org.apiguardian:apiguardian-api:1.1.2:jar:test", "org.junit.platform:junit-platform-commons:1.14.4:jar:test", "org.opentest4j:opentest4j:1.3.0:jar:test"]
+dependencies = ["org.apiguardian:apiguardian-api:1.1.2:jar:test", "org.junit.platform:junit-platform-commons:1.14.5:jar:test", "org.opentest4j:opentest4j:1.3.0:jar:test"]
 
 [[package]]
 id = "org.junit.platform:junit-platform-launcher"
-version = "1.14.4"
+version = "1.14.5"
 source = "central"
 scope = "test"
 direct = false
-jar = "blobs/v2/sha256/768d62f1b2a523713b702db53609c230af62bbd645fc2c07a7d794df4da32228/junit-platform-launcher-1.14.4.jar"
-pom = "blobs/v2/sha256/1197a74ac2b4d71172f56cb9c4b09e54c001e6ae89f46a7873b38c6e6b608bd5/junit-platform-launcher-1.14.4.pom"
-jarSha256 = "768d62f1b2a523713b702db53609c230af62bbd645fc2c07a7d794df4da32228"
-pomSha256 = "1197a74ac2b4d71172f56cb9c4b09e54c001e6ae89f46a7873b38c6e6b608bd5"
+jar = "blobs/v2/sha256/fe3900474a50d89e5241f3c74faaf913ffd4baffa30beba5666b65f4cef51fb9/junit-platform-launcher-1.14.5.jar"
+pom = "blobs/v2/sha256/99e4ae9b048f590bcd0ffe19e0cf725911e6681762681fe2b4ef0eed6d2c9af1/junit-platform-launcher-1.14.5.pom"
+jarSha256 = "fe3900474a50d89e5241f3c74faaf913ffd4baffa30beba5666b65f4cef51fb9"
+pomSha256 = "99e4ae9b048f590bcd0ffe19e0cf725911e6681762681fe2b4ef0eed6d2c9af1"
 members = ["apps/jarproof", "guardrails/jarproof-architecture-tests", "modules/jarproof-api", "modules/jarproof-engine"]
-dependencies = ["org.apiguardian:apiguardian-api:1.1.2:jar:test", "org.junit.platform:junit-platform-engine:1.14.4:jar:test"]
+dependencies = ["org.apiguardian:apiguardian-api:1.1.2:jar:test", "org.junit.platform:junit-platform-engine:1.14.5:jar:test"]
 
 [[package]]
 id = "org.junit.platform:junit-platform-reporting"
-version = "1.14.4"
+version = "1.14.5"
 source = "central"
 scope = "test"
 direct = false
-jar = "blobs/v2/sha256/4a1d32f0f09d29f046ca51a81b8bfbc0f829392892672ea2e2cd530cd9c4b212/junit-platform-reporting-1.14.4.jar"
-pom = "blobs/v2/sha256/351620364b21758391b24824f0061f000bb696974350279f3a61b0d72c726df8/junit-platform-reporting-1.14.4.pom"
-jarSha256 = "4a1d32f0f09d29f046ca51a81b8bfbc0f829392892672ea2e2cd530cd9c4b212"
-pomSha256 = "351620364b21758391b24824f0061f000bb696974350279f3a61b0d72c726df8"
+jar = "blobs/v2/sha256/56aca0eb9b39bad3cdca2eba4758c13c744a33e78a883a27e166a4148c10fcc7/junit-platform-reporting-1.14.5.jar"
+pom = "blobs/v2/sha256/25d75c6ba20c53489fb86dd3c60643f5261660e6560fd41b3f9921da8b46bb64/junit-platform-reporting-1.14.5.pom"
+jarSha256 = "56aca0eb9b39bad3cdca2eba4758c13c744a33e78a883a27e166a4148c10fcc7"
+pomSha256 = "25d75c6ba20c53489fb86dd3c60643f5261660e6560fd41b3f9921da8b46bb64"
 members = ["apps/jarproof", "guardrails/jarproof-architecture-tests", "modules/jarproof-api", "modules/jarproof-engine"]
-dependencies = ["org.apiguardian:apiguardian-api:1.1.2:jar:test", "org.junit.platform:junit-platform-launcher:1.14.4:jar:test", "org.opentest4j.reporting:open-test-reporting-tooling-spi:0.2.3:jar:test"]
+dependencies = ["org.apiguardian:apiguardian-api:1.1.2:jar:test", "org.junit.platform:junit-platform-launcher:1.14.5:jar:test", "org.opentest4j.reporting:open-test-reporting-tooling-spi:0.2.3:jar:test"]
 
 [[package]]
 id = "org.opentest4j.reporting:open-test-reporting-tooling-spi"
